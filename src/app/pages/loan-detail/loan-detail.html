@@ -1,0 +1,25 @@
+<button class="back-btn" (click)="goBack()">⬅ Volver</button>
+
+<div class="loan-detail-wrapper" *ngIf="loan">
+
+  <h2 class="loan-code">{{ loan!.code }}</h2>
+
+  <div class="detail">
+
+    <p><strong>Estado:</strong> {{ loan!.status }}</p>
+
+    <p><strong>Monto prestado:</strong> $ {{ loan!.amount }}</p>
+
+    <p><strong>Interés:</strong> {{ loan!.interestRate }} %</p>
+
+    <p><strong>Total a pagar:</strong> $ {{ loan!.totalToPay }}</p>
+
+    <p><strong>Fecha de vencimiento:</strong> {{ loan!.dueDate }}</p>
+
+    <p><strong>Fecha de creación:</strong> {{ loan!.createdAt }}</p>
+
+    <p><strong>Deudor:</strong> {{ loan!.debtorName }}</p>
+
+  </div>
+
+</div>

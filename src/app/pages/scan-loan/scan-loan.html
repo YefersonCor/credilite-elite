@@ -1,0 +1,15 @@
+<div class="wrapper">
+
+  <button class="back" (click)="goBack()">← Volver</button>
+
+  <h1 class="title">Escanear préstamo</h1>
+  <p class="subtitle">Ingresa el código del préstamo</p>
+
+  <label>Código del préstamo</label>
+  <input type="text" [(ngModel)]="code" name="code" placeholder="Ejemplo: ABC12345" />
+
+  <p class="error" *ngIf="error">{{ error }}</p>
+
+  <button class="btn" (click)="search()">Buscar préstamo</button>
+
+</div>

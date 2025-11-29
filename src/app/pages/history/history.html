@@ -1,0 +1,69 @@
+<div class="wrapper">
+
+  <button class="back-btn" (click)="goBack()">⬅ Volver</button>
+
+  <h1 class="section-title">Historial</h1>
+  <p class="subtitle">
+    Consulta todos tus préstamos creados y tus deudas activas
+  </p>
+
+  <!-- Préstamos creados -->
+  <section class="section">
+    <h2 class="section-subtitle">Préstamos creados</h2>
+
+    <div *ngIf="createdLoans.length === 0" class="empty">
+      No has creado préstamos.
+    </div>
+
+    <div *ngFor="let loan of createdLoans" class="card" (click)="openDetail(loan.code)">
+      <div class="row">
+        <span class="label">Código:</span>
+        <span class="value">{{ loan.code }}</span>
+      </div>
+
+      <div class="row">
+        <span class="label">Total:</span>
+        <span class="value">${{ loan.totalToPay | number:'1.2-2' }}</span>
+      </div>
+
+      <div class="row">
+        <span class="label">Vence:</span>
+        <span class="value">{{ loan.dueDate | date:'dd/MM/yyyy' }}</span>
+      </div>
+
+      <div class="status" [ngClass]="loan.status === 'Pagado' ? 'paid' : 'pending'">
+        {{ loan.status }}
+      </div>
+    </div>
+  </section>
+
+  <!-- Mis deudas -->
+  <section class="section">
+    <h2 class="section-subtitle">Mis deudas</h2>
+
+    <div *ngIf="myDebts.length === 0" class="empty">
+      No tienes deudas activas.
+    </div>
+
+    <div *ngFor="let loan of myDebts" class="card" (click)="openDetail(loan.code)">
+      <div class="row">
+        <span class="label">Préstamo:</span>
+        <span class="value">{{ loan.code }}</span>
+      </div>
+
+      <div class="row">
+        <span class="label">Debo pagar:</span>
+        <span class="value">${{ loan.totalToPay | number:'1.2-2' }}</span>
+      </div>
+
+      <div class="row">
+        <span class="label">Vence:</span>
+        <span class="value">{{ loan.dueDate | date:'dd/MM/yyyy' }}</span>
+      </div>
+
+      <div class="status" [ngClass]="loan.status === 'Pagado' ? 'paid' : 'pending'">
+        {{ loan.status }}
+      </div>
+    </div>
+  </section>
+</div>

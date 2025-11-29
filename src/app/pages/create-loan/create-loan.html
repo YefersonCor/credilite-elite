@@ -1,0 +1,48 @@
+<div class="create-wrapper">
+
+  <button class="back-btn" (click)="goHome()">⬅ Volver</button>
+
+  <h1 class="title">Crear nuevo préstamo</h1>
+  <p class="subtitle">Completa la información para generar tu préstamo</p>
+
+  <form class="form" (submit)="generateLoan(); $event.preventDefault()">
+
+    <div class="input-group">
+      <label>Monto</label>
+      <input type="number" [(ngModel)]="amount" name="amount" required placeholder="Ej: 500000">
+    </div>
+
+    <div class="input-group">
+      <label>Tasa de interés (%)</label>
+      <input type="number" [(ngModel)]="interestRate" name="interestRate" required placeholder="Ej: 5">
+    </div>
+
+    <div class="input-group">
+      <label>Fecha de vencimiento</label>
+      <input type="date" [(ngModel)]="dueDate" name="dueDate" required>
+    </div>
+
+    <div class="input-group">
+      <label>Nombre del deudor</label>
+      <input type="text" [(ngModel)]="debtorName" name="debtorName" required placeholder="Ej: Juan Pérez">
+    </div>
+
+    <div class="input-group">
+      <label>Correo del deudor</label>
+      <input type="email" [(ngModel)]="debtorEmail" name="debtorEmail" required placeholder="Ej: correo@gmail.com">
+    </div>
+
+    <button class="create-btn" type="submit">Generar préstamo</button>
+
+  </form>
+
+  <!-- Resultado -->
+  <div class="result" *ngIf="loanCreated">
+    <h2>Préstamo creado correctamente 🎉</h2>
+    <p><strong>Código:</strong> {{ loanCode }}</p>
+    <p><strong>Total a pagar:</strong> ${{ totalToPay }}</p>
+
+    <button class="home-btn" (click)="goHome()">Volver al inicio</button>
+  </div>
+
+</div>

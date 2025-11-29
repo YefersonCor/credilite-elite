@@ -1,0 +1,115 @@
+/* ======== CONTENEDOR GLOBAL ======== */
+.wrapper {
+  width: 100%;
+  max-width: 650px;
+  margin: 0 auto;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;  /* antes center; ahora arriba */
+  align-items: center;
+  text-align: center;
+
+  padding-top: 20px;
+}
+
+/* ======== BOTÓN VOLVER ======== */
+.back-btn {
+  align-self: flex-start;   /* lo deja alineado a la izquierda dentro del wrapper */
+  margin-bottom: 15px;
+  background: none;
+  border: none;
+  color: #007bff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  text-decoration: underline;
+}
+
+/* ======== TÍTULOS ======== */
+.section-title {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  margin-bottom: 25px;
+  color: #555;
+  max-width: 500px;     /* centra mejor en pantallas grandes */
+}
+
+/* ======== SECCIÓN ======== */
+.section {
+  width: 100%;
+  margin-bottom: 25px;
+  text-align: left;     /* para que los títulos queden alineados bonitos */
+}
+
+/* ======== SUBTÍTULOS ======== */
+.section-subtitle {
+  font-size: 20px;
+  margin-bottom: 10px;
+  padding-left: 5px;
+}
+
+/* ======== MENSAJES VACÍOS ======== */
+.empty {
+  background: #f3f8ff;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  border: 1px solid #e2ecff;
+}
+
+/* ======== TARJETAS ======== */
+.card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  margin-top: 12px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* FILAS */
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+
+.label {
+  font-weight: bold;
+}
+
+.value {
+  color: #444;
+}
+
+/* ESTADOS */
+.status {
+  margin-top: 12px;
+  padding: 7px;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.paid {
+  background: #d8f8e1;
+  color: #0f8a3b;
+}
+
+.pending {
+  background: #fff4d8;
+  color: #bb7a00;
+}

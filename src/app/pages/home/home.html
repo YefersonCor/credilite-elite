@@ -1,0 +1,47 @@
+<div class="home-wrapper">
+  <div class="home-card">
+    <div class="header">
+      <div>
+        <p class="app-name">CrediLite Elite</p>
+        <h1 class="title">Hola, {{ userName }}</h1>
+        <p class="subtitle">Gestiona tus préstamos personales</p>
+      </div>
+
+      <button class="logout-btn" (click)="logout()">
+        Cerrar sesión
+      </button>
+    </div>
+
+    <div class="menu">
+      <div class="card primary" (click)="goCreateLoan()">
+        <div class="icon-circle primary">
+          <span>+</span>
+        </div>
+        <div class="card-text">
+          <h2>Crear préstamo</h2>
+          <p>Genera un nuevo préstamo y comparte el código con tu deudor.</p>
+        </div>
+      </div>
+
+      <div class="card" (click)="goHistory()">
+        <div class="icon-circle">
+          <span>📑</span>
+        </div>
+        <div class="card-text">
+          <h2>Ver historial</h2>
+          <p>Consulta los préstamos que has creado y tus deudas activas.</p>
+        </div>
+      </div>
+
+      <div class="card" (click)="goScan()">
+        <div class="icon-circle">
+          <span>🔍</span>
+        </div>
+        <div class="card-text">
+          <h2>Escanear código</h2>
+          <p>Busca un préstamo existente ingresando su código.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

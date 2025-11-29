@@ -1,0 +1,119 @@
+/* ====== CONTENEDOR GENERAL ====== */
+.wrapper {
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 25px;
+  font-family: "Inter", sans-serif;
+  color: #222;
+}
+
+/* ====== TITULO ====== */
+.title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #0A506F;
+}
+
+.subtitle {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* ====== TARJETA DE INFORMACIÓN ====== */
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  margin-bottom: 25px;
+}
+
+/* ====== FILAS ====== */
+.row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #444;
+}
+
+.value {
+  font-weight: 700;
+  color: #0A506F;
+}
+
+/* ====== QR CODE ====== */
+.qr-container {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.loan-code {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #222;
+}
+
+/* ====== ESTADO ====== */
+.status {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.status.paid {
+  background: #d4edda;
+  color: #155724;
+}
+
+/* ====== BOTONES ====== */
+.btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.2s;
+}
+
+/* Botón pagar */
+.btn-primary {
+  background: #0597C5;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #04789c;
+}
+
+/* Botón volver */
+.btn-secondary {
+  background: #E5E5E5;
+  color: #333;
+}
+
+.btn-secondary:hover {
+  background: #d0d0d0;
+}

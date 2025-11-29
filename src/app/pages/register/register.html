@@ -1,0 +1,30 @@
+<div class="register-wrapper">
+  <div class="register-card">
+
+    <h1 class="title">Crear cuenta</h1>
+    <p class="subtitle">Regístrate para comenzar</p>
+
+    <form (ngSubmit)="register()">
+
+      <label>Nombre completo</label>
+      <input type="text" [(ngModel)]="name" name="name" required />
+
+      <label>Correo electrónico</label>
+      <input type="email" [(ngModel)]="email" name="email" required />
+
+      <label>Contraseña</label>
+      <input type="password" [(ngModel)]="password" name="password" required />
+
+      <p class="error" *ngIf="error">{{ error }}</p>
+
+      <button type="submit" class="btn">Registrarme</button>
+
+    </form>
+
+    <p class="bottom-text">
+      ¿Ya tienes cuenta?
+      <a (click)="goLogin()">Inicia sesión aquí</a>
+    </p>
+
+  </div>
+</div>
